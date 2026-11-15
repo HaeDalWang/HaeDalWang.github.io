@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<style>
+  body { max-width: 680px; margin: 40px auto; padding: 0 16px; font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", sans-serif; color: #222; background: #fff; }
+  a { color: #0645ad; }
+  pre, code { background: #f4f4f4; font-size: 14px; }
+  pre { padding: 12px; overflow-x: auto; }
+  header a { color: inherit; text-decoration: none; font-weight: bold; }
+  .date { color: #888; font-size: 14px; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #ddd; background: #111; } a { color: #8ab4f8; } pre, code { background: #222; }
+  }
+</style>
+</head>
+<body>
+<header><a href="{{ '/' | relative_url }}">{{ site.title }}</a></header>
+{% if page.date %}<h1>{{ page.title }}</h1><p class="date">{{ page.date | date: "%Y-%m-%d" }}</p>{% endif %}
+{{ content }}
+</body>
+</html>
