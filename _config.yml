@@ -1,7 +1,0 @@
-title: HaeDalWang
-lang: ko
-permalink: /:year/:month/:day/:title/
-defaults:
-  - scope: { path: "" }
-    values: { layout: default }
-timezone: Asia/Seoul
